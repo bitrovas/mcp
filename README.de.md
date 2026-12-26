@@ -22,6 +22,10 @@ Keine Konten, keine API-Schlüssel, keine Cookies, keine gespeicherten Kundendat
 
 Der Server sendet `Authorization: L402 <macaroon>:<preimage>` an `api.bitrovas.ch` und gibt das Ergebnis zurück.
 
+Optionaler Partnercode: `campaign` (`p-` plus sechs Zeichen) bei einem bezahlten Tool. Der Server sendet ihn als `X-Bitrovas-Campaign`. Ein gültiger, nicht gesperrter Code schreibt dem Partner 20 % des bezahlten Preises gut. Aufrufe ohne `campaign` bleiben unverändert.
+
+Partnerprogramm: Wer Bitrovas-Dienste bewirbt, erhält 20 % des bezahlten Preises jeder zugeordneten, bezahlten Nutzung. https://www.bitrovas.ch/partner
+
 ## Tools
 
 ### Kostenlose Tools (ohne Rechnung)
