@@ -22,6 +22,10 @@ No accounts, no API keys, no cookies, no customer data stored. Paid endpoints us
 
 The server sends `Authorization: L402 <macaroon>:<preimage>` to `api.bitrovas.ch` and returns the service result.
 
+Optional partner code: pass `campaign` (`p-` plus six characters) on a paid tool. The server forwards it as `X-Bitrovas-Campaign`. A valid, unblocked code credits the partner 20 % of the paid price. Calls without `campaign` stay unchanged.
+
+Partner program: promoters receive 20% of the paid price of each attributed paid use. https://www.bitrovas.ch/partner
+
 ## Tools
 
 ### Free Tools (No Invoice)
